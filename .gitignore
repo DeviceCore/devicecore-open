@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-types
+.DS_Store
+apps/*/dist
+apps/*/dist-types
+packages/*/dist
+.turbo
+.cache
+.playwright-cli
+build-logs
+coverage
+*.tsbuildinfo
+.env

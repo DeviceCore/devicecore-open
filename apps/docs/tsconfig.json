@@ -1,0 +1,24 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "composite": true,
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "rootDir": "src",
+    "outDir": "dist-types",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@devicecore/core": ["../../packages/core/src/index.ts"],
+      "@devicecore/frames-free": ["../../packages/frames-free/src/index.ts"],
+      "@devicecore/react": ["../../packages/react/src/index.ts"]
+    }
+  },
+  "references": [
+    { "path": "../../packages/core" },
+    { "path": "../../packages/frames-free" },
+    { "path": "../../packages/react" }
+  ],
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

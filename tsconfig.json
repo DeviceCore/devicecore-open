@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/frames-free" },
+    { "path": "./packages/react" },
+    { "path": "./apps/docs" },
+    { "path": "./apps/demo" }
+  ]
+}
