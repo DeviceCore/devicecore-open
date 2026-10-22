@@ -13,6 +13,12 @@ Before implementation, read:
 /Volumes/ExternalSSD/Orgs/devicecore/notes/development-testing.md
 ```
 
+If a public package or docs change mentions production delivery, asset hosting, Cloudflare, API routing, or deployment, also read:
+
+```text
+/Volumes/ExternalSSD/Orgs/devicecore/notes/production-deployment-handoff.md
+```
+
 Also read:
 
 ```text
@@ -40,6 +46,8 @@ Do not add:
 - paid frame/model assets
 - raw manufacturer models
 - full DeviceShells asset corpus
+
+Production infrastructure is owned by `devicecore-platform`; do not add Terraform, Wrangler production routes, production secrets, or private deployment automation to this public repo.
 
 ## UI Rules
 
